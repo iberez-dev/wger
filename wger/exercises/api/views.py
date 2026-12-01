@@ -89,7 +89,9 @@ class ExerciseViewSet(ModelViewSet):
     For a read-only endpoint with all the information of an exercise, see /api/v2/exerciseinfo/
     """
 
-    queryset = Exercise.with_translations.all()
+    queryset = Exercise.with_translations.prefetch_related(
+        'muscles', 'muscles_secondary', 'equipment'
+    )
     serializer_class = ExerciseSerializer
     permission_classes = (CanCreateExercises,)
     throttle_classes = (CreateScopedRateThrottle,)

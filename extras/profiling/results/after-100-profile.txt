@@ -1,0 +1,43 @@
+         103840 function calls (99521 primitive calls) in 0.069 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1057 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.069    0.069 exercise_list.py:73(request)
+        1    0.000    0.000    0.069    0.069 test.py:294(get)
+        1    0.000    0.000    0.069    0.069 test.py:201(get)
+        1    0.000    0.000    0.069    0.069 test.py:234(generic)
+        1    0.000    0.000    0.069    0.069 client.py:633(generic)
+        1    0.000    0.000    0.069    0.069 test.py:289(request)
+        1    0.000    0.000    0.069    0.069 test.py:243(request)
+        1    0.000    0.000    0.069    0.069 client.py:1066(request)
+        1    0.000    0.000    0.069    0.069 client.py:169(__call__)
+        1    0.000    0.000    0.068    0.068 test.py:260(get_response)
+        1    0.000    0.000    0.068    0.068 base.py:137(get_response)
+     19/1    0.000    0.000    0.068    0.068 exception.py:52(inner)
+     13/1    0.000    0.000    0.068    0.068 deprecation.py:302(__call__)
+        1    0.000    0.000    0.068    0.068 middleware.py:46(__call__)
+        1    0.000    0.000    0.068    0.068 middleware.py:183(__call__)
+        1    0.000    0.000    0.068    0.068 middleware.py:34(sync_middleware)
+        1    0.000    0.000    0.068    0.068 middleware.py:39(middleware)
+        1    0.000    0.000    0.067    0.067 middleware.py:42(__call__)
+        1    0.000    0.000    0.067    0.067 base.py:175(_get_response)
+        1    0.000    0.000    0.066    0.066 csrf.py:64(_view_wrapper)
+        1    0.000    0.000    0.066    0.066 viewsets.py:102(view)
+        1    0.000    0.000    0.066    0.066 views.py:490(dispatch)
+        1    0.000    0.000    0.066    0.066 mixins.py:37(list)
+        1    0.000    0.000    0.041    0.041 generics.py:169(paginate_queryset)
+        1    0.000    0.000    0.041    0.041 pagination.py:349(paginate_queryset)
+  311/305    0.000    0.000    0.040    0.000 query.py:1998(_fetch_all)
+  304/301    0.000    0.000    0.040    0.000 query.py:375(__iter__)
+        1    0.000    0.000    0.033    0.033 query.py:1367(_prefetch_related_objects)
+        1    0.000    0.000    0.033    0.033 query.py:2348(prefetch_related_objects)
+        3    0.001    0.000    0.032    0.011 query.py:2576(prefetch_one_level)
+        1    0.000    0.000    0.021    0.021 serializers.py:816(data)
+        1    0.000    0.000    0.021    0.021 serializers.py:237(data)
+        1    0.000    0.000    0.021    0.021 serializers.py:728(to_representation)
+      100    0.001    0.000    0.021    0.000 serializers.py:530(to_representation)
+8529/5025    0.002    0.000    0.016    0.000 {built-in method builtins.getattr}
+
+

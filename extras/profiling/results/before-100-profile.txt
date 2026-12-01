@@ -1,0 +1,43 @@
+         290390 function calls (280452 primitive calls) in 0.306 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1011 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.307    0.307 exercise_list.py:73(request)
+        1    0.000    0.000    0.306    0.306 test.py:294(get)
+        1    0.000    0.000    0.306    0.306 test.py:201(get)
+        1    0.000    0.000    0.306    0.306 test.py:234(generic)
+        1    0.000    0.000    0.306    0.306 client.py:633(generic)
+        1    0.000    0.000    0.306    0.306 test.py:289(request)
+        1    0.000    0.000    0.306    0.306 test.py:243(request)
+        1    0.000    0.000    0.306    0.306 client.py:1066(request)
+        1    0.000    0.000    0.306    0.306 client.py:169(__call__)
+        1    0.000    0.000    0.306    0.306 test.py:260(get_response)
+        1    0.000    0.000    0.306    0.306 base.py:137(get_response)
+     19/1    0.000    0.000    0.306    0.306 exception.py:52(inner)
+     13/1    0.000    0.000    0.306    0.306 deprecation.py:302(__call__)
+        1    0.000    0.000    0.306    0.306 middleware.py:46(__call__)
+        1    0.000    0.000    0.305    0.305 middleware.py:183(__call__)
+        1    0.000    0.000    0.305    0.305 middleware.py:34(sync_middleware)
+        1    0.000    0.000    0.305    0.305 middleware.py:39(middleware)
+        1    0.000    0.000    0.305    0.305 middleware.py:42(__call__)
+        1    0.000    0.000    0.305    0.305 base.py:175(_get_response)
+        1    0.000    0.000    0.304    0.304 csrf.py:64(_view_wrapper)
+        1    0.000    0.000    0.304    0.304 viewsets.py:102(view)
+        1    0.000    0.000    0.304    0.304 views.py:490(dispatch)
+        1    0.000    0.000    0.303    0.303 mixins.py:37(list)
+        1    0.000    0.000    0.289    0.289 serializers.py:816(data)
+        1    0.000    0.000    0.289    0.289 serializers.py:237(data)
+        1    0.000    0.000    0.289    0.289 serializers.py:728(to_representation)
+      100    0.004    0.000    0.289    0.003 serializers.py:530(to_representation)
+      305    0.002    0.000    0.245    0.001 query.py:1998(_fetch_all)
+      301    0.000    0.000    0.244    0.001 query.py:375(__iter__)
+      701    0.004    0.000    0.243    0.000 query.py:89(__iter__)
+      300    0.001    0.000    0.237    0.001 relations.py:563(to_representation)
+      305    0.002    0.000    0.149    0.000 compiler.py:1594(execute_sql)
+      305    0.005    0.000    0.120    0.000 compiler.py:756(as_sql)
+      305    0.002    0.000    0.080    0.000 compiler.py:80(pre_sql_setup)
+     1532    0.001    0.000    0.063    0.000 query.py:302(query)
+
+
